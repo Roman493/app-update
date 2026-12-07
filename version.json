@@ -1,11 +1,11 @@
 {
-    "changelog":  "材料库按材料导出：一条记录一个文件夹，详情摘要命名，附汇总清单与每条清单 Excel",
+    "changelog":  "材料库字段级筛选；按材料导出改为模块台账（字段一致）+ 每条台账/材料清单",
     "force":  false,
-    "versionName":  "2.1.77",
-    "sha256":  "312e1b5e5bb4800587746851f5518cc1e3dc8b1936793d618bfbba8fea879ea4",
-    "versionCode":  277,
+    "versionName":  "2.1.78",
+    "sha256":  "ffe6739444482676ba5e692a29733d685623d1f5c85369a7e7a77689b42a3441",
+    "versionCode":  278,
     "apkUrls":  [
-                    "https://github.com/Roman493/app-update/releases/download/v2.1.77/app-v2.1.77-arm64.apk"
+                    "https://github.com/Roman493/app-update/releases/download/v2.1.78/app-v2.1.78-arm64.apk"
                 ],
-    "apkUrl":  "https://ghfast.top/https://github.com/Roman493/app-update/releases/download/v2.1.77/app-v2.1.77-arm64.apk"
+    "apkUrl":  "https://ghfast.top/https://github.com/Roman493/app-update/releases/download/v2.1.78/app-v2.1.78-arm64.apk"
 }
