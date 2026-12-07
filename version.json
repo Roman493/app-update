@@ -1,11 +1,11 @@
 {
-    "changelog":  "材料库字段级筛选；按材料导出改为模块台账（字段一致）+ 每条台账/材料清单",
+    "changelog":  "材料库导出文件夹名加入小区：详情摘要_小区_编号",
     "force":  false,
-    "versionName":  "2.1.78",
-    "sha256":  "ffe6739444482676ba5e692a29733d685623d1f5c85369a7e7a77689b42a3441",
-    "versionCode":  278,
+    "versionName":  "2.1.79",
+    "sha256":  "f1188bdd4658036b332270bc7fc719931ade1336ec8eb952998345338a648cd9",
+    "versionCode":  279,
     "apkUrls":  [
-                    "https://github.com/Roman493/app-update/releases/download/v2.1.78/app-v2.1.78-arm64.apk"
+                    "https://github.com/Roman493/app-update/releases/download/v2.1.79/app-v2.1.79-arm64.apk"
                 ],
-    "apkUrl":  "https://ghfast.top/https://github.com/Roman493/app-update/releases/download/v2.1.78/app-v2.1.78-arm64.apk"
+    "apkUrl":  "https://ghfast.top/https://github.com/Roman493/app-update/releases/download/v2.1.79/app-v2.1.79-arm64.apk"
 }
