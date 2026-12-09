@@ -1,11 +1,11 @@
 {
-    "changelog":  "材料库导出文件夹名加入小区：详情摘要_小区_编号",
-    "force":  false,
-    "versionName":  "2.1.79",
-    "sha256":  "f1188bdd4658036b332270bc7fc719931ade1336ec8eb952998345338a648cd9",
-    "versionCode":  279,
-    "apkUrls":  [
-                    "https://github.com/Roman493/app-update/releases/download/v2.1.79/app-v2.1.79-arm64.apk"
-                ],
-    "apkUrl":  "https://ghfast.top/https://github.com/Roman493/app-update/releases/download/v2.1.79/app-v2.1.79-arm64.apk"
+  "versionCode": 280,
+  "versionName": "2.1.80",
+  "apkUrl": "https://ghfast.top/https://github.com/Roman493/app-update/releases/download/v2.1.80/app-v2.1.80-arm64.apk",
+  "apkUrls": [
+    "https://github.com/Roman493/app-update/releases/download/v2.1.80/app-v2.1.80-arm64.apk"
+  ],
+  "sha256": "dafb5db59e4f00af6a3cf62a20cd641ee4729eba86b985dab2a03532afe1530a",
+  "changelog": "材料库整本台账导出（含无附件记录）；批处理可合并成一份 Word；模板占位符同义词自动映射",
+  "force": false
 }
