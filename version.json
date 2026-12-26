@@ -1,11 +1,11 @@
 {
-  "versionCode": 280,
-  "versionName": "2.1.80",
-  "apkUrl": "https://ghfast.top/https://github.com/Roman493/app-update/releases/download/v2.1.80/app-v2.1.80-arm64.apk",
-  "apkUrls": [
-    "https://github.com/Roman493/app-update/releases/download/v2.1.80/app-v2.1.80-arm64.apk"
-  ],
-  "sha256": "dafb5db59e4f00af6a3cf62a20cd641ee4729eba86b985dab2a03532afe1530a",
-  "changelog": "材料库整本台账导出（含无附件记录）；批处理可合并成一份 Word；模板占位符同义词自动映射",
-  "force": false
+    "changelog":  "登录后/启动时自动拉取云端最新；拉取加速（模块并行、附件6路并发、跳过已有附件）；新设备自动绑表",
+    "force":  false,
+    "versionName":  "2.1.81",
+    "sha256":  "20cc81eaf5d9e06ea42943d8bd4c19fb14de8f86237b82c078ca62d92bd5bd41",
+    "versionCode":  281,
+    "apkUrls":  [
+                    "https://github.com/Roman493/app-update/releases/download/v2.1.81/app-v2.1.81-arm64.apk"
+                ],
+    "apkUrl":  "https://ghfast.top/https://github.com/Roman493/app-update/releases/download/v2.1.81/app-v2.1.81-arm64.apk"
 }
